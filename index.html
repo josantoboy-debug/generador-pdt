@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es" data-nav-version="20260831-appnav1" data-tts-policy-version="20260831-critical1" data-estb-mac-version="20260904-estbmac1">
+<html lang="es" data-nav-version="20261201-appnav2" data-tts-policy-version="20260831-critical1" data-estb-mac-version="20260904-estbmac1">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="app-navigation-version" content="20260831-appnav1">
+  <meta name="app-navigation-version" content="20261201-appnav2">
   <meta name="tts-policy-version" content="20260831-critical1">
   <meta name="estb-mac-version" content="20260904-estbmac1">
   <title>GENERADOR CODIGO DE BARRAS - Fuentes Estandarizadas PDT</title>
@@ -42,7 +42,7 @@
     .app-suite-link.active{background:#2f6fe4;border-color:#4f8cff;color:#fff;box-shadow:0 4px 12px rgba(47,111,228,.24)}
     .app-suite-link .app-suite-link-mark{width:22px;height:22px;display:grid;place-items:center;border-radius:6px;background:rgba(127,127,127,.14);font-size:10px;font-weight:900}
     .app-suite-link.active .app-suite-link-mark{background:rgba(255,255,255,.18)}
-    @media(max-width:760px){.app-suite-bar{align-items:stretch;flex-direction:column;gap:8px}.app-suite-nav{margin-left:0;display:grid;grid-template-columns:1fr 1fr}.app-suite-link{min-width:0;width:100%}.app-suite-title small{white-space:normal}}
+    @media(max-width:760px){.app-suite-bar{align-items:stretch;flex-direction:column;gap:8px}.app-suite-nav{margin-left:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.app-suite-link{min-width:0;width:100%}.app-suite-title small{white-space:normal}}
     @media(max-width:420px){.app-suite-title small{display:none}.app-suite-link{padding:8px 7px;font-size:10px}}
     @media print{.app-suite-bar{display:none!important}}
   </style>
@@ -63,7 +63,7 @@
 <body>
 
   <div class="app-shell">
-    <header class="app-suite-bar" data-nav-version="20260831-appnav1">
+    <header class="app-suite-bar" data-nav-version="20261201-appnav2">
       <div class="app-suite-title">
         <div class="app-suite-mark" aria-hidden="true">P</div>
         <div class="app-suite-title-text"><strong>HERRAMIENTAS PDT</strong><small>Navegación entre aplicaciones</small></div>
@@ -71,6 +71,7 @@
       <nav class="app-suite-nav" aria-label="Cambiar de aplicación">
         <a class="app-suite-link active" aria-current="page" href="https://josantoboy-debug.github.io/generador-pdt/"><span class="app-suite-link-mark" aria-hidden="true">G</span><span>Generador PDT</span></a>
         <a class="app-suite-link" href="https://josantoboy-debug.github.io/match-equipos/"><span class="app-suite-link-mark" aria-hidden="true">M</span><span>Match Equipos</span></a>
+        <a class="app-suite-link" href="https://josantoboy-debug.github.io/match-equipos/portapapeles/"><span class="app-suite-link-mark" aria-hidden="true">P</span><span>Portapapeles</span></a>
       </nav>
     </header>
 
